@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "what-to-notice-when-kitchen-feels-too-full",
+      "date": "2026-11-28",
+      "category": "Kitchen Systems",
+      "title": "What to Notice When the Kitchen Feels Too Full",
+      "summary": "A careful, shame-free article about noticing kitchen fullness through function, language, and small decisions rather than blame.",
+      "author": {
+        "id": "june-carter",
+        "name": "June Carter"
+      },
+      "seo": {
+        "seoTitle": "What to Notice When the Kitchen Feels Too Full | Daily Support Guide",
+        "metaDescription": "Notice why a kitchen feels too full by separating useful items, waiting items, and undecided items without shame or perfection language.",
+        "primaryKeyword": "kitchen feels too full",
+        "secondaryKeywords": [
+          "crowded kitchen notes",
+          "kitchen clutter without shame",
+          "kitchen decision pressure"
+        ],
+        "searchIntent": "informational",
+        "h1": "What to Notice When the Kitchen Feels Too Full",
+        "h2": [
+          "Full is not the same as failed",
+          "Separate useful from undecided",
+          "Watch for pressure words",
+          "Choose one decision, not a verdict"
+        ],
+        "faq": [
+          "Why does my kitchen feel too full?",
+          "How can I describe kitchen clutter without shame?",
+          "Should I remove everything from the kitchen at once?"
+        ],
+        "internalLinks": [
+          "kitchen-rule-never-worked",
+          "kitchen-language-after-messy-week",
+          "kitchen-system-vs-rule"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No shame language",
+          "No product recommendations",
+          "No food moralizing",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "A kitchen can feel too full before it is objectively full. The feeling often comes from mixed jobs: food to use, tools to move, unopened bags, old notes, and decisions that were delayed for good reasons."
+        },
+        {
+          "type": "p",
+          "text": "The wording matters here. A crowded kitchen is not a character report. It is a room asking for clearer categories."
+        },
+        {
+          "type": "h2",
+          "text": "Full is not the same as failed"
+        },
+        {
+          "type": "p",
+          "text": "Try not to begin with a verdict. Too much, terrible, impossible, and never under control may feel true in the moment, but those words do not tell you what needs to move."
+        },
+        {
+          "type": "p",
+          "text": "Use more useful language: waiting food, daily tools, items with no current place, food to decide about soon. These phrases point to action without turning the room into a problem about you."
+        },
+        {
+          "type": "h2",
+          "text": "Separate useful from undecided"
+        },
+        {
+          "type": "p",
+          "text": "Some items are used often. Some are waiting for a meal. Some are undecided. When everything sits together, the useful items become harder to reach and the undecided items feel louder than they are."
+        },
+        {
+          "type": "p",
+          "text": "Make one small separation. Put daily items together. Put undecided items in one visible place. Do not ask every object to justify itself in the same hour."
+        },
+        {
+          "type": "h2",
+          "text": "Watch for pressure words"
+        },
+        {
+          "type": "p",
+          "text": "Words like should, always, and finally can make the kitchen feel more demanding. They may push a small home task into a performance."
+        },
+        {
+          "type": "p",
+          "text": "A softer sentence can still be honest: this shelf is hard to use, this item needs a place, this food needs a decision. Precision is kinder than pressure."
+        },
+        {
+          "type": "h2",
+          "text": "Choose one decision, not a verdict"
+        },
+        {
+          "type": "p",
+          "text": "When the kitchen feels too full, choose one decision that restores movement. Clear one start spot. Move one category. Put one undecided group where it can be reviewed later."
+        },
+        {
+          "type": "p",
+          "text": "The kitchen does not need to prove anything. It only needs to become a little easier to use."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "five-minute-kitchen-reset-no-plan",
       "date": "2026-11-27",
       "category": "Kitchen Systems",

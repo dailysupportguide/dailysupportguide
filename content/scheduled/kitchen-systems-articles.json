@@ -438,7 +438,7 @@
     "slug": "what-to-notice-when-kitchen-feels-too-full",
     "title": "What to Notice When the Kitchen Feels Too Full",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "june-carter",
       "name": "June Carter"
@@ -576,7 +576,8 @@
       "claude": "passed",
       "grokRequired": false
     },
-    "originalPlannedDate": "2026-10-03"
+    "originalPlannedDate": "2026-10-03",
+    "publishedOn": "2026-11-28"
   },
   {
     "day": 5,
