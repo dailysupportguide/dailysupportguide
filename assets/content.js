@@ -1,6 +1,113 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "simple-note-for-what-belongs-within-reach",
+      "date": "2026-11-29",
+      "category": "Kitchen Systems",
+      "title": "A Simple Note for What Belongs Within Reach",
+      "summary": "A practical reach-based kitchen note for deciding which items deserve the easiest spots without buying anything new.",
+      "author": {
+        "id": "theo-grant",
+        "name": "Theo Grant"
+      },
+      "seo": {
+        "seoTitle": "A Simple Note for What Belongs Within Reach | Daily Support Guide",
+        "metaDescription": "Use a simple reach-based kitchen note to decide which everyday items should stay easiest to access without adding gear or strict rules.",
+        "primaryKeyword": "kitchen items within reach",
+        "secondaryKeywords": [
+          "reach based kitchen note",
+          "kitchen access system",
+          "everyday kitchen items"
+        ],
+        "searchIntent": "informational",
+        "h1": "A Simple Note for What Belongs Within Reach",
+        "h2": [
+          "Make a reach list before moving things",
+          "Use frequency before preference",
+          "Keep the source of the note visible",
+          "Leave some easy space unassigned"
+        ],
+        "faq": [
+          "How do I decide what belongs within reach in the kitchen?",
+          "Should everyday kitchen items be stored together?",
+          "Do I need new organizers to make items easier to reach?"
+        ],
+        "internalLinks": [
+          "pantry-shelf-you-use",
+          "weekly-kitchen-map",
+          "one-page-kitchen-routine"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No gear recommendations",
+          "No brand examples",
+          "No rigid rules",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "Before moving the kitchen around, make a reach note. It is a short record of which items are used often enough to deserve the easiest spots. The note keeps the decision practical."
+        },
+        {
+          "type": "h2",
+          "text": "Make a reach list before moving things"
+        },
+        {
+          "type": "p",
+          "text": "Use three columns: item, how often it is used, and where it is now. Keep the entries plain. Mug. Cutting board. Oats. Lunch container. Tea. Pan. Bag clips."
+        },
+        {
+          "type": "p",
+          "text": "The first version does not need to be complete. Five to eight items are enough to show whether the easiest spaces match real use."
+        },
+        {
+          "type": "h2",
+          "text": "Use frequency before preference"
+        },
+        {
+          "type": "p",
+          "text": "An item can be liked and still not need the easiest spot. Another item can be boring and still deserve front-row access because it starts several meals or snacks each week."
+        },
+        {
+          "type": "p",
+          "text": "Put daily items first. Then several-times-a-week items. Occasional items can move farther back unless they are difficult to lift or need a safer place for another practical reason."
+        },
+        {
+          "type": "h2",
+          "text": "Keep the source of the note visible"
+        },
+        {
+          "type": "p",
+          "text": "Write where the information came from: this week, weekday mornings, packed lunches, shared dinners, or weekend cooking. A reach note based on real use is easier to trust than one based on how the kitchen should work."
+        },
+        {
+          "type": "p",
+          "text": "If the week changes, the note can change. That is a feature, not a failure."
+        },
+        {
+          "type": "h2",
+          "text": "Leave some easy space unassigned"
+        },
+        {
+          "type": "p",
+          "text": "Do not fill every reachable spot. Empty access is useful. It gives the kitchen room for groceries, leftovers, tomorrow morning, or a temporary item that needs attention."
+        },
+        {
+          "type": "p",
+          "text": "A good reach note does not decide the whole kitchen. It identifies what deserves less friction today."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "what-to-notice-when-kitchen-feels-too-full",
       "date": "2026-11-28",
       "category": "Kitchen Systems",
