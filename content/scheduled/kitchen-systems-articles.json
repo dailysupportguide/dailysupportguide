@@ -728,7 +728,7 @@
     "slug": "pantry-shelf-you-actually-use",
     "title": "How to Build a Pantry Shelf You Actually Use",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "mara-lin",
       "name": "Mara Lin"
@@ -866,7 +866,8 @@
       "claude": "passed",
       "grokRequired": false
     },
-    "originalPlannedDate": "2026-10-05"
+    "originalPlannedDate": "2026-10-05",
+    "publishedOn": "2026-11-30"
   },
   {
     "day": 7,

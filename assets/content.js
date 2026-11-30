@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "pantry-shelf-you-actually-use",
+      "date": "2026-11-30",
+      "category": "Kitchen Systems",
+      "title": "How to Build a Pantry Shelf You Actually Use",
+      "summary": "A structured pantry shelf method that starts with use frequency, visible open items, and plain zones instead of a full pantry overhaul.",
+      "author": {
+        "id": "mara-lin",
+        "name": "Mara Lin"
+      },
+      "seo": {
+        "seoTitle": "Build a Pantry Shelf You Actually Use | Daily Support Guide",
+        "metaDescription": "Build a pantry shelf you actually use by grouping open items, daily basics, and flexible foods without buying organizers or making rigid rules.",
+        "primaryKeyword": "pantry shelf you use",
+        "secondaryKeywords": [
+          "pantry shelf system",
+          "usable pantry routine",
+          "open pantry items"
+        ],
+        "searchIntent": "informational",
+        "h1": "How to Build a Pantry Shelf You Actually Use",
+        "h2": [
+          "Start with use frequency",
+          "Give open items the front row",
+          "Keep flexible food in one zone",
+          "Review the shelf before adding more"
+        ],
+        "faq": [
+          "How do I make a pantry shelf easier to use?",
+          "What should go in the front of a pantry shelf?",
+          "Do pantry systems require special storage products?"
+        ],
+        "internalLinks": [
+          "make-kitchen-easier-to-start-from",
+          "pantry-list-already-open",
+          "weekly-kitchen-map"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No storage product recommendations",
+          "No brand examples",
+          "No strict meal plan",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "A pantry shelf becomes useful when the easiest spaces match the foods that actually get used. Start with use, not appearance."
+        },
+        {
+          "type": "p",
+          "text": "The shelf does not need matching containers or a new label system. It needs a few visible zones that make the next meal or snack easier to begin."
+        },
+        {
+          "type": "h2",
+          "text": "Start with use frequency"
+        },
+        {
+          "type": "p",
+          "text": "Make three groups: used most days, used some weeks, and rarely used. Put the daily group where it can be reached without moving other items first."
+        },
+        {
+          "type": "p",
+          "text": "This is a function check. An item can be ordinary and still deserve the best shelf space if it starts breakfast, lunch packing, or a quick dinner often."
+        },
+        {
+          "type": "h2",
+          "text": "Give open items the front row"
+        },
+        {
+          "type": "p",
+          "text": "Open bags, jars, and boxes are easier to forget when they sit behind unopened food. Give them the front row for a week. If the front row gets crowded, that is information."
+        },
+        {
+          "type": "p",
+          "text": "The point is not to force every open item into a meal. It is to make the existing food easier to see before buying more of the same category."
+        },
+        {
+          "type": "h2",
+          "text": "Keep flexible food in one zone"
+        },
+        {
+          "type": "p",
+          "text": "Flexible pantry food is food that can help more than one meal: a grain, a canned item, a plain snack, or something that pairs with leftovers. Keep that group together."
+        },
+        {
+          "type": "p",
+          "text": "A flexible zone gives the shelf a backup role without turning the kitchen into a strict plan."
+        },
+        {
+          "type": "h2",
+          "text": "Review the shelf before adding more"
+        },
+        {
+          "type": "p",
+          "text": "Before the next grocery list, look at the daily group, the open row, and the flexible zone. Write one line: use first, replace soon, or leave alone."
+        },
+        {
+          "type": "p",
+          "text": "A pantry shelf you actually use is not the neatest shelf. It is the shelf that tells the truth about the week."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "simple-note-for-what-belongs-within-reach",
       "date": "2026-11-29",
       "category": "Kitchen Systems",
