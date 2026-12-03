@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "half-used-pantry-items",
+      "date": "2026-12-03",
+      "category": "Kitchen Systems",
+      "title": "What to Do With Half-Used Pantry Items",
+      "summary": "A warm pantry routine for half-used bags, boxes, and jars that keeps food visible without guilt or a complicated system.",
+      "author": {
+        "id": "nora-vale",
+        "name": "Nora Vale"
+      },
+      "seo": {
+        "seoTitle": "What to Do With Half-Used Pantry Items | Daily Support Guide",
+        "metaDescription": "Use a simple half-used pantry item routine to keep open food visible, easier to use, and less likely to disappear behind unopened food.",
+        "primaryKeyword": "half used pantry items",
+        "secondaryKeywords": [
+          "open pantry food routine",
+          "pantry items going unused",
+          "simple pantry note"
+        ],
+        "searchIntent": "informational",
+        "h1": "What to Do With Half-Used Pantry Items",
+        "h2": [
+          "Put the half-used group where it can be seen",
+          "Pair one item with a real meal",
+          "Use a short note when memory is the problem",
+          "Let the shelf change slowly"
+        ],
+        "faq": [
+          "How can I remember half-used pantry items?",
+          "What should I do with open pantry food?",
+          "How do I avoid wasting pantry items without guilt?"
+        ],
+        "internalLinks": [
+          "pantry-shelf-you-actually-use",
+          "pantry-list-already-open",
+          "groceries-going-unused"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No waste shame",
+          "No product suggestions",
+          "No strict meal planning",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "Half-used pantry items have a quiet way of becoming invisible. A bag gets folded over. A box slides behind another box. A jar waits for the meal you meant to make last week."
+        },
+        {
+          "type": "p",
+          "text": "This is normal kitchen drift. It can be handled with a small routine, not a scolding."
+        },
+        {
+          "type": "h2",
+          "text": "Put the half-used group where it can be seen"
+        },
+        {
+          "type": "p",
+          "text": "Choose one shelf edge or one shallow section for open items. The goal is visibility. If everything open has to be searched for, the kitchen is asking too much from memory."
+        },
+        {
+          "type": "p",
+          "text": "Keep the group imperfect. A folded bag and a jar with a note are still easier to use than a hidden item with no reminder."
+        },
+        {
+          "type": "h2",
+          "text": "Pair one item with a real meal"
+        },
+        {
+          "type": "p",
+          "text": "Pick one half-used item and connect it to a meal that already happens. Oats near breakfast. Crackers near lunch packing. Rice near the dinner shelf. The pair should feel ordinary."
+        },
+        {
+          "type": "p",
+          "text": "You do not have to use every open item this week. One useful pair is enough to bring the shelf back into the conversation."
+        },
+        {
+          "type": "h2",
+          "text": "Use a short note when memory is the problem"
+        },
+        {
+          "type": "p",
+          "text": "A note can be plain: open first, use with soup, add to lunch, check before shopping. Do not write a full plan if a few words will do."
+        },
+        {
+          "type": "p",
+          "text": "The note is not a command. It is a small kindness to the next version of the day."
+        },
+        {
+          "type": "h2",
+          "text": "Let the shelf change slowly"
+        },
+        {
+          "type": "p",
+          "text": "After a week, see which open items moved and which did not. That tells you more than a perfect pantry photo ever could."
+        },
+        {
+          "type": "p",
+          "text": "A half-used item is not a failure. It is simply food that needs to be seen again."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "pantry-shelf-you-actually-use",
       "date": "2026-11-30",
       "category": "Kitchen Systems",

@@ -875,7 +875,7 @@
     "slug": "half-used-pantry-items",
     "title": "What to Do With Half-Used Pantry Items",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "nora-vale",
       "name": "Nora Vale"
@@ -1013,7 +1013,8 @@
       "claude": "passed",
       "grokRequired": false
     },
-    "originalPlannedDate": "2026-10-06"
+    "originalPlannedDate": "2026-10-06",
+    "publishedOn": "2026-12-03"
   },
   {
     "day": 8,
