@@ -1,6 +1,113 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "pantry-list-already-open",
+      "date": "2026-12-04",
+      "category": "Kitchen Systems",
+      "title": "The Pantry List That Starts With What Is Already Open",
+      "summary": "A direct open-item pantry checklist that starts the grocery list from what is already open instead of what sounds useful later.",
+      "author": {
+        "id": "eli-brooks",
+        "name": "Eli Brooks"
+      },
+      "seo": {
+        "seoTitle": "The Pantry List That Starts With What Is Already Open | Daily Support Guide",
+        "metaDescription": "Start a pantry list with open items, repeated staples, and one next use so grocery planning stays practical and low-pressure.",
+        "primaryKeyword": "pantry list already open",
+        "secondaryKeywords": [
+          "open pantry checklist",
+          "simple pantry list",
+          "pantry grocery planning"
+        ],
+        "searchIntent": "informational",
+        "h1": "The Pantry List That Starts With What Is Already Open",
+        "h2": [
+          "Write open items first",
+          "Mark repeat items separately",
+          "Add one next use",
+          "Keep the list short"
+        ],
+        "faq": [
+          "How do I start a pantry list?",
+          "Why should open pantry items go first?",
+          "How long should a pantry list be?"
+        ],
+        "internalLinks": [
+          "half-used-pantry-items",
+          "pantry-shelf-you-actually-use",
+          "grocery-list-from-meals"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No strict meal plan",
+          "No product recommendations",
+          "No brand examples",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "Start with what is open. Not what sounds useful. Not what a future week might need. Open food is already part of the kitchen."
+        },
+        {
+          "type": "h2",
+          "text": "Write open items first"
+        },
+        {
+          "type": "p",
+          "text": "Make a short column. Open pasta. Open rice. Open crackers. Open flour. Open jar. Use plain names. Do not add a meal plan yet."
+        },
+        {
+          "type": "p",
+          "text": "If the item is hard to identify, write where it is. Top shelf. Back left. Door shelf. The location is part of the list."
+        },
+        {
+          "type": "h2",
+          "text": "Mark repeat items separately"
+        },
+        {
+          "type": "p",
+          "text": "Some pantry items come back every week or almost every week. Put those in a repeat section. Keep them separate from the open list so they do not hide what needs attention now."
+        },
+        {
+          "type": "p",
+          "text": "Repeat does not mean required. It means familiar enough to check before buying again."
+        },
+        {
+          "type": "h2",
+          "text": "Add one next use"
+        },
+        {
+          "type": "p",
+          "text": "Next to one open item, write one possible use. Lunch side. Soup add-in. Breakfast. Snack shelf. Dinner backup. One use is enough."
+        },
+        {
+          "type": "p",
+          "text": "Do not turn every item into a task. Pick the one most likely to help this week."
+        },
+        {
+          "type": "h2",
+          "text": "Keep the list short"
+        },
+        {
+          "type": "p",
+          "text": "A useful pantry list can fit on a few lines. When it gets too long, it stops being a reminder and starts becoming another pile."
+        },
+        {
+          "type": "p",
+          "text": "The open-item list works because it begins with what the kitchen already has."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "half-used-pantry-items",
       "date": "2026-12-03",
       "category": "Kitchen Systems",

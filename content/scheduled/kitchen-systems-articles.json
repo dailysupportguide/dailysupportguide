@@ -1022,7 +1022,7 @@
     "slug": "pantry-list-already-open",
     "title": "The Pantry List That Starts With What Is Already Open",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "eli-brooks",
       "name": "Eli Brooks"
@@ -1156,7 +1156,8 @@
       "claude": "passed",
       "grokRequired": false
     },
-    "originalPlannedDate": "2026-10-07"
+    "originalPlannedDate": "2026-10-07",
+    "publishedOn": "2026-12-04"
   },
   {
     "day": 9,
