@@ -1165,7 +1165,7 @@
     "slug": "compare-pantry-staples-without-winner",
     "title": "How to Compare Pantry Staples Without Picking a Winner",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "theo-grant",
       "name": "Theo Grant"
@@ -1303,7 +1303,8 @@
       "claude": "passed",
       "grokRequired": false
     },
-    "originalPlannedDate": "2026-10-08"
+    "originalPlannedDate": "2026-10-08",
+    "publishedOn": "2026-12-05"
   },
   {
     "day": 10,

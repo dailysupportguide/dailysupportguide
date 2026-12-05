@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "compare-pantry-staples-without-winner",
+      "date": "2026-12-05",
+      "category": "Kitchen Systems",
+      "title": "How to Compare Pantry Staples Without Picking a Winner",
+      "summary": "A practical note-sheet approach to comparing pantry staples by use, fit, and unknowns without ranking foods or naming products.",
+      "author": {
+        "id": "theo-grant",
+        "name": "Theo Grant"
+      },
+      "seo": {
+        "seoTitle": "Compare Pantry Staples Without Picking a Winner | Daily Support Guide",
+        "metaDescription": "Compare pantry staples with a simple note sheet focused on use, fit, source, and unknowns instead of winners, brands, or product rankings.",
+        "primaryKeyword": "compare pantry staples",
+        "secondaryKeywords": [
+          "pantry staple comparison",
+          "compare staple foods",
+          "pantry note sheet"
+        ],
+        "searchIntent": "informational",
+        "h1": "How to Compare Pantry Staples Without Picking a Winner",
+        "h2": [
+          "Start with the source of the note",
+          "Compare use before preference",
+          "Write what remains unknown",
+          "Avoid winner language"
+        ],
+        "faq": [
+          "How can I compare pantry staples?",
+          "Should pantry staples be ranked?",
+          "What belongs in a pantry comparison note?"
+        ],
+        "internalLinks": [
+          "pantry-shelf-you-actually-use",
+          "source-aware-grocery-note",
+          "kitchen-system-review"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No product ranking",
+          "No brand examples",
+          "No nutrition superiority claims",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "A pantry comparison note does not need a winner. It needs a reason the comparison exists."
+        },
+        {
+          "type": "p",
+          "text": "Put the source at the top: shelf check, grocery list, receipt memory, meal note, or household request. A comparison without a source is easy to overread later."
+        },
+        {
+          "type": "h2",
+          "text": "Start with the source of the note"
+        },
+        {
+          "type": "p",
+          "text": "Write where the comparison came from. Maybe two similar staples keep showing up. Maybe one item is open and another is unopened. Maybe a repeated meal works better with one shape or texture."
+        },
+        {
+          "type": "p",
+          "text": "The source keeps the note practical. It prevents a small pantry question from becoming a general judgment about food."
+        },
+        {
+          "type": "h2",
+          "text": "Compare use before preference"
+        },
+        {
+          "type": "p",
+          "text": "Use four fields: used with, used by, used how often, and hard to use because. These fields are usually more helpful than best, worst, or perfect."
+        },
+        {
+          "type": "p",
+          "text": "Preference can still matter. It just belongs next to real use, not above it."
+        },
+        {
+          "type": "h2",
+          "text": "Write what remains unknown"
+        },
+        {
+          "type": "p",
+          "text": "Leave a line for unknowns. Maybe the item has not been used enough. Maybe the package is hard to store. Maybe it only worked for one meal. Unknown is a valid note."
+        },
+        {
+          "type": "p",
+          "text": "A visible unknown is better than a confident guess."
+        },
+        {
+          "type": "h2",
+          "text": "Avoid winner language"
+        },
+        {
+          "type": "p",
+          "text": "Winner language makes a pantry comparison sound larger than it is. Try fit this week, easy to reach, used twice, still open, or not needed now."
+        },
+        {
+          "type": "p",
+          "text": "The note should help the next grocery decision, not crown a permanent favorite."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "pantry-list-already-open",
       "date": "2026-12-04",
       "category": "Kitchen Systems",
