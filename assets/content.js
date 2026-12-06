@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "pantry-words-food-decisions-bigger",
+      "date": "2026-12-06",
+      "category": "Kitchen Systems",
+      "title": "Pantry Words That Make Food Decisions Feel Bigger Than They Are",
+      "summary": "A precise, language-first article about replacing pressure-heavy pantry words with practical terms that support ordinary food decisions.",
+      "author": {
+        "id": "june-carter",
+        "name": "June Carter"
+      },
+      "seo": {
+        "seoTitle": "Pantry Words That Make Food Decisions Feel Bigger | Daily Support Guide",
+        "metaDescription": "Notice pantry words that add pressure to food decisions, and use practical language for open items, repeat foods, and food to decide soon.",
+        "primaryKeyword": "pantry food decision words",
+        "secondaryKeywords": [
+          "pantry language",
+          "food decision pressure",
+          "shame free pantry notes"
+        ],
+        "searchIntent": "informational",
+        "h1": "Pantry Words That Make Food Decisions Feel Bigger Than They Are",
+        "h2": [
+          "Pressure words blur the real task",
+          "Use practical pantry categories",
+          "Do not upgrade a small note into a rule",
+          "Let the wording stay ordinary"
+        ],
+        "faq": [
+          "What pantry words add pressure?",
+          "How can pantry notes avoid shame?",
+          "Why does wording matter in kitchen routines?"
+        ],
+        "internalLinks": [
+          "what-to-notice-when-kitchen-feels-too-full",
+          "pantry-list-already-open",
+          "kitchen-system-vs-rule"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No moral labels",
+          "No shame language",
+          "No diet rules",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "Pantry language can make a small decision feel heavier than it is. The food on the shelf may only need a place, a reminder, or a next use. The words around it can turn that into something larger."
+        },
+        {
+          "type": "p",
+          "text": "The wording matters because a pantry note is supposed to reduce friction, not add judgment."
+        },
+        {
+          "type": "h2",
+          "text": "Pressure words blur the real task"
+        },
+        {
+          "type": "p",
+          "text": "Words like always, never, ruined, wasted, and failed do not tell you what to do next. They often point at frustration, not at the shelf itself."
+        },
+        {
+          "type": "p",
+          "text": "More precise words are usually more useful: open, unopened, easy to reach, hard to see, used soon, not needed now."
+        },
+        {
+          "type": "h2",
+          "text": "Use practical pantry categories"
+        },
+        {
+          "type": "p",
+          "text": "A pantry can be described by function. Daily. Flexible. Open. Backup. Waiting. These words keep the decision close to the kitchen instead of turning it into a comment about discipline."
+        },
+        {
+          "type": "p",
+          "text": "Function words also leave room for real life. A food can wait without being wrong. An open item can need attention without becoming a problem."
+        },
+        {
+          "type": "h2",
+          "text": "Do not upgrade a small note into a rule"
+        },
+        {
+          "type": "p",
+          "text": "A note that says use open rice first is not the same as a rule about every dinner. Keep the sentence small enough to match the decision."
+        },
+        {
+          "type": "p",
+          "text": "When wording becomes too broad, it can make the kitchen feel supervised. Pantry notes work better when they stay close to one shelf, one item, or one week."
+        },
+        {
+          "type": "h2",
+          "text": "Let the wording stay ordinary"
+        },
+        {
+          "type": "p",
+          "text": "The best pantry sentence may be very plain: open first, move forward, check before shopping, use with lunch, leave for later. Plain language is easier to follow when the day is already full."
+        },
+        {
+          "type": "p",
+          "text": "A pantry word should make the next decision smaller, not louder."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "compare-pantry-staples-without-winner",
       "date": "2026-12-05",
       "category": "Kitchen Systems",

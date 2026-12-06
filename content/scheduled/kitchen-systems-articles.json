@@ -1312,7 +1312,7 @@
     "slug": "pantry-words-food-decisions-bigger",
     "title": "Pantry Words That Make Food Decisions Feel Bigger Than They Are",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "june-carter",
       "name": "June Carter"
@@ -1450,7 +1450,8 @@
       "claude": "passed",
       "grokRequired": false
     },
-    "originalPlannedDate": "2026-10-09"
+    "originalPlannedDate": "2026-10-09",
+    "publishedOn": "2026-12-06"
   },
   {
     "day": 11,
