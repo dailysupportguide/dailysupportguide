@@ -1607,7 +1607,7 @@
     "slug": "stop-losing-small-things-in-fridge",
     "title": "How to Stop Losing Small Things in the Fridge",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "eli-brooks",
       "name": "Eli Brooks"
@@ -1746,7 +1746,8 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-11"
+    "originalPlannedDate": "2026-10-11",
+    "publishedOn": "2026-12-08"
   },
   {
     "day": 13,

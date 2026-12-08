@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "stop-losing-small-things-in-fridge",
+      "date": "2026-12-08",
+      "category": "Kitchen Systems",
+      "title": "How to Stop Losing Small Things in the Fridge",
+      "summary": "A direct fridge visibility checklist for small jars, packets, leftovers, and opened foods that tend to disappear.",
+      "author": {
+        "id": "eli-brooks",
+        "name": "Eli Brooks"
+      },
+      "seo": {
+        "seoTitle": "How to Stop Losing Small Things in the Fridge | Daily Support Guide",
+        "metaDescription": "Stop losing small things in the fridge with a simple visibility checklist for jars, packets, leftovers, and opened foods.",
+        "primaryKeyword": "stop losing food in fridge",
+        "secondaryKeywords": [
+          "fridge visibility checklist",
+          "small fridge items",
+          "fridge organization routine"
+        ],
+        "searchIntent": "informational",
+        "h1": "How to Stop Losing Small Things in the Fridge",
+        "h2": [
+          "Find the repeat hiding places",
+          "Move small items into one sight line",
+          "Write a short door note",
+          "Check before buying again"
+        ],
+        "faq": [
+          "Why do small things get lost in the fridge?",
+          "How can I keep small fridge items visible?",
+          "Should I reorganize the whole fridge?"
+        ],
+        "internalLinks": [
+          "fridge-layout-for-tired-weeknights",
+          "fridge-note-helps-tomorrow",
+          "five-minute-kitchen-reset-no-plan"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No guilt language",
+          "No product recommendations",
+          "No food safety guarantees",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "Small fridge items get lost because they are small. Not because you failed the fridge."
+        },
+        {
+          "type": "p",
+          "text": "Use a quick visibility check. Keep it practical."
+        },
+        {
+          "type": "h2",
+          "text": "Find the repeat hiding places"
+        },
+        {
+          "type": "p",
+          "text": "Look in the back corners, door shelves, and behind taller containers. Write down what disappears more than once. Jars. Packets. Half containers. Small leftovers."
+        },
+        {
+          "type": "p",
+          "text": "Do not fix every shelf first. Find the pattern."
+        },
+        {
+          "type": "h2",
+          "text": "Move small items into one sight line"
+        },
+        {
+          "type": "p",
+          "text": "Put small items where your eyes already go. One shelf edge works. One door section works. A small group is easier to scan than five scattered spots."
+        },
+        {
+          "type": "p",
+          "text": "Keep the group loose. The goal is to see it, not display it."
+        },
+        {
+          "type": "h2",
+          "text": "Write a short door note"
+        },
+        {
+          "type": "p",
+          "text": "Use five words or fewer: small jars front shelf, use open sauce, check left door, lunch box inside. Short notes get read when the door is open."
+        },
+        {
+          "type": "p",
+          "text": "If the note needs a paragraph, the system is too big."
+        },
+        {
+          "type": "h2",
+          "text": "Check before buying again"
+        },
+        {
+          "type": "p",
+          "text": "Before adding another small item, check the sight line. If a similar item is already open, bring it forward first."
+        },
+        {
+          "type": "p",
+          "text": "The fridge gets easier when small things stop needing a search party."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "fridge-layout-for-tired-weeknights",
       "date": "2026-12-07",
       "category": "Kitchen Systems",
