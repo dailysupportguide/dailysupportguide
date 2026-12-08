@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "fridge-layout-for-tired-weeknights",
+      "date": "2026-12-07",
+      "category": "Kitchen Systems",
+      "title": "A Fridge Layout for Tired Weeknights",
+      "summary": "A structured fridge layout for tired evenings, using visible zones for ready food, open items, and flexible dinner starters.",
+      "author": {
+        "id": "mara-lin",
+        "name": "Mara Lin"
+      },
+      "seo": {
+        "seoTitle": "A Fridge Layout for Tired Weeknights | Daily Support Guide",
+        "metaDescription": "Use a simple fridge layout for tired weeknights with ready food, open items, and flexible dinner starters kept easy to see.",
+        "primaryKeyword": "fridge layout weeknights",
+        "secondaryKeywords": [
+          "weeknight fridge system",
+          "fridge zones for dinner",
+          "easy fridge layout"
+        ],
+        "searchIntent": "informational",
+        "h1": "A Fridge Layout for Tired Weeknights",
+        "h2": [
+          "Put ready food in the first sight line",
+          "Keep open items together",
+          "Use one zone for dinner starters",
+          "Review the layout after a normal night"
+        ],
+        "faq": [
+          "How can I arrange a fridge for weeknight dinners?",
+          "What should be easiest to see in the fridge?",
+          "Do I need special containers for a fridge layout?"
+        ],
+        "internalLinks": [
+          "make-kitchen-easier-to-start-from",
+          "leftover-shelf-see-what-is-ready",
+          "weekly-kitchen-map"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No appliance or container brands",
+          "No food safety guarantees",
+          "No diet rules",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "A tired weeknight fridge should answer one question quickly: what can start dinner without a search? The layout does not have to be beautiful. It has to be readable."
+        },
+        {
+          "type": "p",
+          "text": "Use zones that match decisions, not zones that only look neat."
+        },
+        {
+          "type": "h2",
+          "text": "Put ready food in the first sight line"
+        },
+        {
+          "type": "p",
+          "text": "The first sight line is the area you notice when the door opens. Use it for food that can help now: leftovers, washed produce, a prepared side, or something already portioned for a meal."
+        },
+        {
+          "type": "p",
+          "text": "Do not bury ready food behind unopened items. Ready food is most useful when the tired version of the day can find it."
+        },
+        {
+          "type": "h2",
+          "text": "Keep open items together"
+        },
+        {
+          "type": "p",
+          "text": "Open items often create the most friction because they ask for memory. Keep them in one visible section. If the section fills up, check it before adding more food to the fridge."
+        },
+        {
+          "type": "p",
+          "text": "This is not a storage rule. It is a visibility rule."
+        },
+        {
+          "type": "h2",
+          "text": "Use one zone for dinner starters"
+        },
+        {
+          "type": "p",
+          "text": "A dinner starter is anything that can begin a meal: a cooked item, a vegetable, a sauce, a plain base, or a leftover that needs a partner. Keep this group near eye level if possible."
+        },
+        {
+          "type": "p",
+          "text": "The zone helps because dinner often begins with one visible starting point, not a complete plan."
+        },
+        {
+          "type": "h2",
+          "text": "Review the layout after a normal night"
+        },
+        {
+          "type": "p",
+          "text": "After one ordinary evening, ask which zone helped and which one disappeared. Move one category if needed. Leave the rest alone."
+        },
+        {
+          "type": "p",
+          "text": "A weeknight fridge layout works when it makes the next decision smaller."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "pantry-words-food-decisions-bigger",
       "date": "2026-12-06",
       "category": "Kitchen Systems",

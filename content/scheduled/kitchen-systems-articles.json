@@ -1459,7 +1459,7 @@
     "slug": "fridge-layout-for-tired-weeknights",
     "title": "A Fridge Layout for Tired Weeknights",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "mara-lin",
       "name": "Mara Lin"
@@ -1598,7 +1598,8 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-10"
+    "originalPlannedDate": "2026-10-10",
+    "publishedOn": "2026-12-07"
   },
   {
     "day": 12,
