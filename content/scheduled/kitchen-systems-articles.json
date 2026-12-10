@@ -1755,7 +1755,7 @@
     "slug": "leftover-shelf-see-what-is-ready",
     "title": "The Leftover Shelf: A Calm Way to See What Is Ready",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "nora-vale",
       "name": "Nora Vale"
@@ -1894,7 +1894,8 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-12"
+    "originalPlannedDate": "2026-10-12",
+    "publishedOn": "2026-12-09"
   },
   {
     "day": 14,

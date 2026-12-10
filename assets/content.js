@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "leftover-shelf-see-what-is-ready",
+      "date": "2026-12-09",
+      "category": "Kitchen Systems",
+      "title": "The Leftover Shelf: A Calm Way to See What Is Ready",
+      "summary": "A gentle leftover shelf routine that helps ready food stay visible without turning dinner into a strict plan.",
+      "author": {
+        "id": "nora-vale",
+        "name": "Nora Vale"
+      },
+      "seo": {
+        "seoTitle": "The Leftover Shelf: A Calm Way to See What Is Ready | Daily Support Guide",
+        "metaDescription": "Use a leftover shelf to keep ready food visible, easier to pair, and less likely to be forgotten during ordinary weeknight decisions.",
+        "primaryKeyword": "leftover shelf system",
+        "secondaryKeywords": [
+          "leftover visibility",
+          "fridge leftover routine",
+          "easy dinner leftovers"
+        ],
+        "searchIntent": "informational",
+        "h1": "The Leftover Shelf: A Calm Way to See What Is Ready",
+        "h2": [
+          "Give ready food one place to land",
+          "Pair leftovers with something ordinary",
+          "Use notes without making demands",
+          "Keep the shelf honest"
+        ],
+        "faq": [
+          "What is a leftover shelf?",
+          "How can leftovers be easier to see?",
+          "Does a leftover shelf replace food safety guidance?"
+        ],
+        "internalLinks": [
+          "fridge-layout-for-tired-weeknights",
+          "fridge-note-helps-tomorrow",
+          "dinner-notes-what-worked"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No food safety guarantees",
+          "No shame language",
+          "No rigid meal rules",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "Leftovers are easier to use when they do not have to introduce themselves every time the fridge opens. A leftover shelf gives ready food one place to be seen."
+        },
+        {
+          "type": "p",
+          "text": "It does not need to be fancy. It just needs to be obvious enough for a tired dinner moment."
+        },
+        {
+          "type": "h2",
+          "text": "Give ready food one place to land"
+        },
+        {
+          "type": "p",
+          "text": "Choose one shelf section for food that is already cooked, opened, or close to ready. Keep it separate from unopened groceries when you can."
+        },
+        {
+          "type": "p",
+          "text": "The shelf is a landing place, not a promise. It helps you see what is available before deciding what else the meal needs."
+        },
+        {
+          "type": "h2",
+          "text": "Pair leftovers with something ordinary"
+        },
+        {
+          "type": "p",
+          "text": "A leftover often becomes useful when it has a simple partner: bread, rice, salad, soup, eggs, fruit, or another food already in the kitchen. The pair does not have to be clever."
+        },
+        {
+          "type": "p",
+          "text": "When dinner feels hard, ordinary is a relief."
+        },
+        {
+          "type": "h2",
+          "text": "Use notes without making demands"
+        },
+        {
+          "type": "p",
+          "text": "A small note can help: use with lunch, add to dinner, needs a partner, ask before shopping. Keep the words kind and practical."
+        },
+        {
+          "type": "p",
+          "text": "Notes should help memory. They should not turn leftovers into homework."
+        },
+        {
+          "type": "h2",
+          "text": "Keep the shelf honest"
+        },
+        {
+          "type": "p",
+          "text": "If the shelf fills up, pause before adding more. Move one item forward, pair one item, or decide that something no longer belongs in the ready-food section."
+        },
+        {
+          "type": "p",
+          "text": "A leftover shelf is calm because it makes food visible without asking the whole week to behave."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "stop-losing-small-things-in-fridge",
       "date": "2026-12-08",
       "category": "Kitchen Systems",
