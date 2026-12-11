@@ -1,6 +1,113 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "fridge-note-helps-tomorrow",
+      "date": "2026-12-10",
+      "category": "Kitchen Systems",
+      "title": "How to Write a Fridge Note That Helps Tomorrow",
+      "summary": "A practical fridge note format that records date, source, next use, and unknowns without becoming a rigid tracking system.",
+      "author": {
+        "id": "theo-grant",
+        "name": "Theo Grant"
+      },
+      "seo": {
+        "seoTitle": "How to Write a Fridge Note That Helps Tomorrow | Daily Support Guide",
+        "metaDescription": "Write a useful fridge note with date, source, next use, and unknowns so tomorrow's food decisions are easier to understand.",
+        "primaryKeyword": "fridge note leftovers",
+        "secondaryKeywords": [
+          "fridge note system",
+          "leftover note format",
+          "kitchen note for tomorrow"
+        ],
+        "searchIntent": "informational",
+        "h1": "How to Write a Fridge Note That Helps Tomorrow",
+        "h2": [
+          "Use four small fields",
+          "Keep the source visible",
+          "Write a next use, not a command",
+          "Leave unknowns in the note"
+        ],
+        "faq": [
+          "What should a fridge note include?",
+          "How can a leftover note help tomorrow?",
+          "Should fridge notes include food safety decisions?"
+        ],
+        "internalLinks": [
+          "leftover-shelf-see-what-is-ready",
+          "stop-losing-small-things-in-fridge",
+          "useful-kitchen-notes"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No rigid tracking",
+          "No food safety guarantees",
+          "No product recommendations",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "A fridge note should be useful tomorrow, not impressive today. Put the information where the next decision can find it."
+        },
+        {
+          "type": "h2",
+          "text": "Use four small fields"
+        },
+        {
+          "type": "p",
+          "text": "Write four fields: date, source, next use, and unknown. Date means when the note was written. Source means where the food came from or why it is there."
+        },
+        {
+          "type": "p",
+          "text": "Next use is one possible direction. Unknown is whatever still needs checking, asking, or deciding later."
+        },
+        {
+          "type": "h2",
+          "text": "Keep the source visible"
+        },
+        {
+          "type": "p",
+          "text": "A note that says sauce is less useful than a note that says opened sauce from dinner. The source gives the item a place in the week."
+        },
+        {
+          "type": "p",
+          "text": "Keep the source short. Grocery trip, Sunday dinner, lunch packing, neighbor meal, takeout side, opened for recipe. That is enough."
+        },
+        {
+          "type": "h2",
+          "text": "Write a next use, not a command"
+        },
+        {
+          "type": "p",
+          "text": "Use words like could, maybe, or try with if that fits the household. A note can guide without ordering anyone around."
+        },
+        {
+          "type": "p",
+          "text": "For example: could go with lunch, maybe dinner side, try with rice, ask before shopping. The note stays flexible."
+        },
+        {
+          "type": "h2",
+          "text": "Leave unknowns in the note"
+        },
+        {
+          "type": "p",
+          "text": "If something needs a check, write that plainly. Unknowns do not need to be solved while the fridge door is open."
+        },
+        {
+          "type": "p",
+          "text": "A useful fridge note keeps tomorrow from starting with a small mystery."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "leftover-shelf-see-what-is-ready",
       "date": "2026-12-09",
       "category": "Kitchen Systems",

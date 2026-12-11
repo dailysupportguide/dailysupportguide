@@ -1903,7 +1903,7 @@
     "slug": "fridge-note-helps-tomorrow",
     "title": "How to Write a Fridge Note That Helps Tomorrow",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "theo-grant",
       "name": "Theo Grant"
@@ -2038,7 +2038,8 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-13"
+    "originalPlannedDate": "2026-10-13",
+    "publishedOn": "2026-12-10"
   },
   {
     "day": 15,
