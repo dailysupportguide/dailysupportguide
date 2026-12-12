@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "careful-language-food-used-soon",
+      "date": "2026-12-11",
+      "category": "Kitchen Systems",
+      "title": "Careful Language for Food That Needs to Be Used Soon",
+      "summary": "A cautious wording guide for food that needs attention soon, keeping fridge notes practical without shame or unsafe freshness advice.",
+      "author": {
+        "id": "june-carter",
+        "name": "June Carter"
+      },
+      "seo": {
+        "seoTitle": "Careful Language for Food That Needs to Be Used Soon | Daily Support Guide",
+        "metaDescription": "Use careful language for food that needs to be used soon, with practical fridge notes that avoid shame, pressure, and unsafe freshness advice.",
+        "primaryKeyword": "food needs to be used soon",
+        "secondaryKeywords": [
+          "fridge note language",
+          "food to use soon",
+          "shame free leftover notes"
+        ],
+        "searchIntent": "informational",
+        "h1": "Careful Language for Food That Needs to Be Used Soon",
+        "h2": [
+          "Attention is not the same as alarm",
+          "Use words that point to the next decision",
+          "Avoid freshness promises",
+          "Keep the note practical"
+        ],
+        "faq": [
+          "How should I label food that needs to be used soon?",
+          "How can fridge notes avoid shame?",
+          "Should a fridge note decide whether food is safe?"
+        ],
+        "internalLinks": [
+          "fridge-note-helps-tomorrow",
+          "leftover-shelf-see-what-is-ready",
+          "kitchen-language-after-messy-week"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No unsafe freshness advice",
+          "No shame language",
+          "No rigid rules",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "Food that needs attention soon does not need dramatic language. It needs a clear next decision."
+        },
+        {
+          "type": "p",
+          "text": "The words on a fridge note can help or add pressure. Choose words that describe the task without making a judgment about the person who reads them."
+        },
+        {
+          "type": "h2",
+          "text": "Attention is not the same as alarm"
+        },
+        {
+          "type": "p",
+          "text": "Use needs attention, check today, or decide soon instead of panic words. These phrases keep the note close to the kitchen task."
+        },
+        {
+          "type": "p",
+          "text": "A calm phrase is not vague. It gives the food a visible status without turning the fridge into a warning board."
+        },
+        {
+          "type": "h2",
+          "text": "Use words that point to the next decision"
+        },
+        {
+          "type": "p",
+          "text": "Try use with lunch, move forward, ask first, pair with dinner, or check before shopping. Each phrase points to a next action."
+        },
+        {
+          "type": "p",
+          "text": "Avoid words that only scold: wasted, ruined, failed, should have, or never again. They do not help the food move."
+        },
+        {
+          "type": "h2",
+          "text": "Avoid freshness promises"
+        },
+        {
+          "type": "p",
+          "text": "A fridge note should not declare that food is safe, unsafe, good, or bad. If a safety question exists, use appropriate food safety guidance rather than guessing from a note."
+        },
+        {
+          "type": "p",
+          "text": "The note can say check. It does not have to decide."
+        },
+        {
+          "type": "h2",
+          "text": "Keep the note practical"
+        },
+        {
+          "type": "p",
+          "text": "A practical note is short enough to read with the door open. Food to decide soon. Use first. Ask before replacing. Move to dinner shelf."
+        },
+        {
+          "type": "p",
+          "text": "Careful language makes the next step clearer and keeps pressure out of the fridge."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "fridge-note-helps-tomorrow",
       "date": "2026-12-10",
       "category": "Kitchen Systems",

@@ -2047,7 +2047,7 @@
     "slug": "careful-language-food-used-soon",
     "title": "Careful Language for Food That Needs to Be Used Soon",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "june-carter",
       "name": "June Carter"
@@ -2186,7 +2186,8 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-14"
+    "originalPlannedDate": "2026-10-14",
+    "publishedOn": "2026-12-11"
   },
   {
     "day": 16,
