@@ -2195,7 +2195,7 @@
     "slug": "freezer-map-people-forget-inside",
     "title": "A Freezer Map for People Who Forget What Is Inside",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "mara-lin",
       "name": "Mara Lin"
@@ -2334,7 +2334,8 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-15"
+    "originalPlannedDate": "2026-10-15",
+    "publishedOn": "2026-12-12"
   },
   {
     "day": 17,

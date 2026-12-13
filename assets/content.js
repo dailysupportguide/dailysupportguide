@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "freezer-map-people-forget-inside",
+      "date": "2026-12-12",
+      "category": "Kitchen Systems",
+      "title": "A Freezer Map for People Who Forget What Is Inside",
+      "summary": "A structured freezer map that uses zones, plain labels, and a short outside note to make frozen food easier to see again.",
+      "author": {
+        "id": "mara-lin",
+        "name": "Mara Lin"
+      },
+      "seo": {
+        "seoTitle": "A Freezer Map for People Who Forget What Is Inside | Daily Support Guide",
+        "metaDescription": "Use a simple freezer map with visible zones, plain labels, and a short outside note so frozen food is easier to find later.",
+        "primaryKeyword": "freezer map inventory",
+        "secondaryKeywords": [
+          "freezer map system",
+          "freezer inventory note",
+          "remember what is in freezer"
+        ],
+        "searchIntent": "informational",
+        "h1": "A Freezer Map for People Who Forget What Is Inside",
+        "h2": [
+          "Start with the door view",
+          "Give each zone one job",
+          "Write labels for finding, not sorting",
+          "Keep the outside note short"
+        ],
+        "faq": [
+          "What is a freezer map?",
+          "How can I remember what is in the freezer?",
+          "Does a freezer map need special containers?"
+        ],
+        "internalLinks": [
+          "fridge-layout-for-tired-weeknights",
+          "leftover-shelf-see-what-is-ready",
+          "weekly-kitchen-map"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No storage product recommendations",
+          "No exact storage-duration advice",
+          "No food safety guarantees",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "A freezer can hide useful food because everything looks like a cold rectangle after a while. A freezer map gives the space a readable shape."
+        },
+        {
+          "type": "p",
+          "text": "The map does not need exact counts or perfect categories. It only needs to help you find a starting point later."
+        },
+        {
+          "type": "h2",
+          "text": "Start with the door view"
+        },
+        {
+          "type": "p",
+          "text": "Open the freezer and write what you can see without moving much. Front left. Door shelf. Top bin. Back corner. Use the freezer's real shape instead of an ideal layout."
+        },
+        {
+          "type": "p",
+          "text": "This first pass shows where food disappears. If one area is always hidden, give it fewer jobs."
+        },
+        {
+          "type": "h2",
+          "text": "Give each zone one job"
+        },
+        {
+          "type": "p",
+          "text": "Choose a few plain zones: ready food, meal starters, bread or breakfast, vegetables or fruit, and unknowns to check. The names can be simpler if your freezer is small."
+        },
+        {
+          "type": "p",
+          "text": "A zone works when it lowers the search. It does not have to hold every possible category."
+        },
+        {
+          "type": "h2",
+          "text": "Write labels for finding, not sorting"
+        },
+        {
+          "type": "p",
+          "text": "Use labels that answer the next question: what is this, where does it live, and what could it start? A plain note such as soup starter or lunch bread is enough."
+        },
+        {
+          "type": "p",
+          "text": "Avoid labels that sound like a rule for the whole household. The label is a finder, not a supervisor."
+        },
+        {
+          "type": "h2",
+          "text": "Keep the outside note short"
+        },
+        {
+          "type": "p",
+          "text": "A freezer map can live on a small note outside the door. Write only the zones and one item that needs attention. If the note becomes a full inventory, it may stop being read."
+        },
+        {
+          "type": "p",
+          "text": "A useful freezer map turns the freezer from a memory test into a place with a few visible paths."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "careful-language-food-used-soon",
       "date": "2026-12-11",
       "category": "Kitchen Systems",
