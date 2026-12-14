@@ -2343,7 +2343,7 @@
     "slug": "two-line-freezer-note",
     "title": "The Two-Line Freezer Note",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "eli-brooks",
       "name": "Eli Brooks"
@@ -2482,7 +2482,8 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-16"
+    "originalPlannedDate": "2026-10-16",
+    "publishedOn": "2026-12-13"
   },
   {
     "day": 18,

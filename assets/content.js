@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "two-line-freezer-note",
+      "date": "2026-12-13",
+      "category": "Kitchen Systems",
+      "title": "The Two-Line Freezer Note",
+      "summary": "A compact freezer note format that records what is inside and the next use without becoming a full tracking system.",
+      "author": {
+        "id": "eli-brooks",
+        "name": "Eli Brooks"
+      },
+      "seo": {
+        "seoTitle": "The Two-Line Freezer Note | Daily Support Guide",
+        "metaDescription": "Use a two-line freezer note to record what is inside and one next use so frozen food is easier to find and use later.",
+        "primaryKeyword": "freezer note system",
+        "secondaryKeywords": [
+          "two line freezer note",
+          "freezer inventory note",
+          "simple freezer checklist"
+        ],
+        "searchIntent": "informational",
+        "h1": "The Two-Line Freezer Note",
+        "h2": [
+          "Line one names the food",
+          "Line two gives the next use",
+          "Keep unknowns visible",
+          "Stop before it becomes a ledger"
+        ],
+        "faq": [
+          "What should a freezer note include?",
+          "How can I make a freezer inventory simpler?",
+          "Should freezer notes include storage dates?"
+        ],
+        "internalLinks": [
+          "freezer-map-people-forget-inside",
+          "fridge-note-helps-tomorrow",
+          "useful-kitchen-notes"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No exact storage-duration advice",
+          "No rigid tracking",
+          "No product recommendations",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "A freezer note gets used when it is short. Two lines are usually enough."
+        },
+        {
+          "type": "p",
+          "text": "Do not start with a full inventory. Start with the food that keeps disappearing."
+        },
+        {
+          "type": "h2",
+          "text": "Line one names the food"
+        },
+        {
+          "type": "p",
+          "text": "Write the plain name first. Soup. Rice. Bread. Chopped vegetables. Cooked beans. If there are two similar items, add one detail that helps you tell them apart."
+        },
+        {
+          "type": "p",
+          "text": "Do not rely on memory. The freezer makes similar packages look related even when they are not."
+        },
+        {
+          "type": "h2",
+          "text": "Line two gives the next use"
+        },
+        {
+          "type": "p",
+          "text": "Write one possible use: lunch, dinner starter, add to soup, breakfast, use with leftovers, check before shopping. One next use is enough."
+        },
+        {
+          "type": "p",
+          "text": "The note should point. It should not plan the whole week."
+        },
+        {
+          "type": "h2",
+          "text": "Keep unknowns visible"
+        },
+        {
+          "type": "p",
+          "text": "If you do not know what something is, write unknown and where it is. Back right. Small bag. Blue lid. The next check becomes easier because the item has a location."
+        },
+        {
+          "type": "p",
+          "text": "An honest unknown is better than a confident guess."
+        },
+        {
+          "type": "h2",
+          "text": "Stop before it becomes a ledger"
+        },
+        {
+          "type": "p",
+          "text": "When the note starts asking for columns, totals, and constant updates, trim it back. A freezer note should help a tired person open the door and recognize one option."
+        },
+        {
+          "type": "p",
+          "text": "Two useful lines beat a perfect list that nobody wants to maintain."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "freezer-map-people-forget-inside",
       "date": "2026-12-12",
       "category": "Kitchen Systems",
