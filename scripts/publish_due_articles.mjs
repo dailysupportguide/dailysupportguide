@@ -33,7 +33,7 @@ function easternParts(date = new Date()) {
     month: "2-digit",
     day: "2-digit",
     hour: "2-digit",
-    hour12: false
+    hourCycle: "h23"
   }).formatToParts(date);
   const values = Object.fromEntries(parts.map((part) => [part.type, part.value]));
   return {
@@ -55,13 +55,6 @@ function writeContent(content) {
 }
 
 const now = easternParts();
-if (now.hour < 7 && process.env.PUBLISH_ANYTIME !== "1") {
-  console.log(`Not publishing because America/New_York hour is ${now.hour}, before 7.`);
-  setOutput("changed", "false");
-  setOutput("published_count", "0");
-  process.exit(0);
-}
-
 const content = loadContent();
 const sourceRecords = scheduledSources.map((source) => ({
   ...source,
@@ -69,13 +62,60 @@ const sourceRecords = scheduledSources.map((source) => ({
   changed: false
 }));
 const existing = new Map(content.articles.map((article) => [article.slug, article]));
+
+// Count the public article date, so stale queue metadata cannot allow a second
+// publication on the same New York date.
+function publishedToday(source) {
+  return source.articles.filter((article) => existing.get(article.slug)?.date === now.date).length;
+}
+
+function checkPublication() {
+  const warnings = [];
+  const rows = [];
+  for (const source of sourceRecords) {
+    const name = path.basename(source.path);
+    const due = source.articles.filter((article) =>
+      article.status === "approved" && article.date <= now.date && !existing.has(article.slug)
+    ).length;
+    const today = publishedToday(source);
+    const missing = source.articles.filter((article) =>
+      article.status === "published" && !existing.has(article.slug)
+    ).length;
+    if (missing) warnings.push(`${name}: ${missing} published queue item(s) are missing from public content.`);
+    if (due && (!source.dailyLimit || today < source.dailyLimit)) {
+      warnings.push(`No publication for ${name}: ${due} approved article(s) are due; ${today} public article(s) dated ${now.date} America/New_York. Current local hour: ${now.hour}.`);
+    }
+    rows.push(`| ${name} | ${due} | ${today} | ${source.dailyLimit || "unchanged"} |`);
+  }
+  for (const message of warnings) console.log(`::warning title=Daily publication missing::${message}`);
+  const summary = [
+    "## Daily publication check", "",
+    `New York date: ${now.date}; local hour: ${now.hour}.`, "",
+    "| Queue | Due and unpublished | Public today | Daily limit |",
+    "| --- | ---: | ---: | --- |", ...rows, "",
+    ...(warnings.length ? warnings.map(message => `- WARNING: ${message}`) : ["Healthy: no publication is missing. Same-day retries respect the daily limit."]), ""
+  ].join("\n");
+  console.log(summary);
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`);
+  return warnings.length === 0;
+}
+
+console.log(`New York publication date: ${now.date}; hour: ${now.hour}; event: ${process.env.GITHUB_EVENT_NAME || "local"}; schedule: ${process.env.PUBLISH_SCHEDULE || "none"}.`);
+if (process.argv.includes("--check")) {
+  process.exit(checkPublication() ? 0 : 1);
+}
+if (now.hour < 7 && process.env.PUBLISH_ANYTIME !== "1") {
+  console.log(`Not publishing because America/New_York hour is ${now.hour}, before 7.`);
+  setOutput("changed", "false");
+  setOutput("published_count", "0");
+  process.exit(0);
+}
+
 let publishedCount = 0;
 let changed = false;
 
 for (const source of sourceRecords) {
-  let sourcePublishedToday = source.articles.filter((article) =>
-    article.status === "published" && article.publishedOn === now.date
-  ).length;
+  let sourcePublishedToday = publishedToday(source);
   for (const article of source.articles) {
     const plannedArticle = Number.isInteger(source.plannedArticleDayOffset)
       ? content.plannedArticles?.find((item) => item.day === article.day + source.plannedArticleDayOffset)
@@ -111,6 +151,7 @@ for (const source of sourceRecords) {
         changed = true;
       }
       article.status = "published";
+      if (source.dailyLimit) article.publishedOn = existingArticle.date;
       if (plannedArticle) plannedArticle.status = "published";
       source.changed = true;
       changed = true;

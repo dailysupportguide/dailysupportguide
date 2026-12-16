@@ -2,23 +2,34 @@ name: Publish Daily Article
 
 on:
   schedule:
-    - cron: "0 11,12 * * *"
+    # Primary publication, then same-day recovery checks (New York local time).
+    - cron: "17 7,10,13,16,20 * * *"
+      timezone: "America/New_York"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: daily-article-publication
+  cancel-in-progress: false
+
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A queued retry must see articles committed by the previous run.
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
       - id: publish
         env:
           PUBLISH_ANYTIME: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          PUBLISH_SCHEDULE: ${{ github.event.schedule }}
         run: node scripts/publish_due_articles.mjs
       - if: steps.publish.outputs.changed == 'true'
         run: |
@@ -35,3 +46,6 @@ jobs:
             git commit -m "Publish due approved article"
             git push
           fi
+      - name: Verify due articles were published
+        if: always() && steps.publish.outcome == 'success'
+        run: node scripts/publish_due_articles.mjs --check
