@@ -2491,7 +2491,7 @@
     "slug": "use-frozen-food-without-complicated-dinner",
     "title": "How to Use Frozen Food Without Making Dinner Complicated",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "nora-vale",
       "name": "Nora Vale"
@@ -2630,7 +2630,8 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-17"
+    "originalPlannedDate": "2026-10-17",
+    "publishedOn": "2026-12-15"
   },
   {
     "day": 19,
