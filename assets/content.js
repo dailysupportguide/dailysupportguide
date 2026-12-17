@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "backup-food-better-than-emergency-food",
+      "date": "2026-12-17",
+      "category": "Kitchen Systems",
+      "title": "Why \"Backup Food\" Is a Better Phrase Than \"Emergency Food\"",
+      "summary": "A careful wording guide that uses backup food language to keep freezer notes practical and less fear-driven.",
+      "author": {
+        "id": "june-carter",
+        "name": "June Carter"
+      },
+      "seo": {
+        "seoTitle": "Why Backup Food Is a Better Phrase Than Emergency Food | Daily Support Guide",
+        "metaDescription": "Use backup food language for freezer and pantry notes so ordinary dinner support stays practical, flexible, and less fear-driven.",
+        "primaryKeyword": "backup food kitchen system",
+        "secondaryKeywords": [
+          "backup food note",
+          "emergency food wording",
+          "freezer backup meal language"
+        ],
+        "searchIntent": "informational",
+        "h1": "Why \"Backup Food\" Is a Better Phrase Than \"Emergency Food\"",
+        "h2": [
+          "Backup lowers the volume",
+          "Use words that describe the job",
+          "Keep the note close to ordinary meals",
+          "Let backup stay flexible"
+        ],
+        "faq": [
+          "What does backup food mean?",
+          "Why avoid emergency food language for everyday kitchen notes?",
+          "How can backup food notes stay practical?"
+        ],
+        "internalLinks": [
+          "use-frozen-food-without-complicated-dinner",
+          "freezer-inventory-what-to-record",
+          "pantry-words-food-decisions-bigger"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No fear-based framing",
+          "No product recommendations",
+          "No diet rules",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "The phrase emergency food can make an ordinary freezer shelf sound more dramatic than it needs to be. Most nights do not need alarm language. They need a usable fallback."
+        },
+        {
+          "type": "p",
+          "text": "Backup food is a calmer phrase. It describes a job without turning dinner into a crisis."
+        },
+        {
+          "type": "h2",
+          "text": "Backup lowers the volume"
+        },
+        {
+          "type": "p",
+          "text": "Backup means available if needed. It can be soup, bread, a cooked base, a frozen portion, or another food that helps when the first plan changes."
+        },
+        {
+          "type": "p",
+          "text": "The word keeps the shelf practical. It does not ask the freezer to solve every hard night."
+        },
+        {
+          "type": "h2",
+          "text": "Use words that describe the job"
+        },
+        {
+          "type": "p",
+          "text": "Try dinner backup, lunch backup, needs partner, easy start, or use when plans change. These phrases tell the next person how the food might help."
+        },
+        {
+          "type": "p",
+          "text": "Avoid words that add pressure, such as failure plan, last chance, panic meal, or rescue dinner. They make the note louder without making the food easier to use."
+        },
+        {
+          "type": "h2",
+          "text": "Keep the note close to ordinary meals"
+        },
+        {
+          "type": "p",
+          "text": "A backup note should still sound like kitchen language. It can point to a weeknight, a lunch box, a simple side, or a meal starter. It does not need a big story."
+        },
+        {
+          "type": "p",
+          "text": "The more ordinary the note feels, the more likely it is to help when the day is already full."
+        },
+        {
+          "type": "h2",
+          "text": "Let backup stay flexible"
+        },
+        {
+          "type": "p",
+          "text": "Backup food does not have to be saved for a perfect reason. If it helps tonight, it belongs in the rotation. If it waits, keep it visible enough to remember."
+        },
+        {
+          "type": "p",
+          "text": "Careful wording makes the freezer feel like support instead of a warning sign."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "freezer-inventory-what-to-record",
       "date": "2026-12-16",
       "category": "Kitchen Systems",

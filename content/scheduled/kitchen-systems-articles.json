@@ -2787,7 +2787,7 @@
     "slug": "backup-food-better-than-emergency-food",
     "title": "Why \"Backup Food\" Is a Better Phrase Than \"Emergency Food\"",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "june-carter",
       "name": "June Carter"
@@ -2926,6 +2926,7 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-19"
+    "originalPlannedDate": "2026-10-19",
+    "publishedOn": "2026-12-17"
   }
 ]
