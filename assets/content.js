@@ -1,6 +1,117 @@
 window.DSG_CONTENT = {
   "articles": [
     {
+      "slug": "freezer-inventory-what-to-record",
+      "date": "2026-12-16",
+      "category": "Kitchen Systems",
+      "title": "Freezer Inventory: What to Record and What to Leave Alone",
+      "summary": "A practical freezer inventory boundary guide that records useful fields while leaving unnecessary tracking alone.",
+      "author": {
+        "id": "theo-grant",
+        "name": "Theo Grant"
+      },
+      "seo": {
+        "seoTitle": "Freezer Inventory: What to Record and What to Leave Alone | Daily Support Guide",
+        "metaDescription": "Make a freezer inventory easier to maintain by recording useful fields and leaving unnecessary tracking out of the note.",
+        "primaryKeyword": "freezer inventory what to record",
+        "secondaryKeywords": [
+          "freezer inventory fields",
+          "simple freezer inventory",
+          "freezer note what to track"
+        ],
+        "searchIntent": "informational",
+        "h1": "Freezer Inventory: What to Record and What to Leave Alone",
+        "h2": [
+          "Record what changes a decision",
+          "Use location as a field",
+          "Leave out details nobody uses",
+          "Review the inventory lightly"
+        ],
+        "faq": [
+          "What should I record in a freezer inventory?",
+          "How detailed should a freezer inventory be?",
+          "How can I keep freezer tracking from getting too big?"
+        ],
+        "internalLinks": [
+          "two-line-freezer-note",
+          "freezer-map-people-forget-inside",
+          "kitchen-system-review"
+        ],
+        "schema": [
+          "Article",
+          "FAQPage"
+        ],
+        "riskNotes": [
+          "No over-tracking",
+          "No exact storage-duration advice",
+          "No product recommendations",
+          "No medical advice"
+        ]
+      },
+      "body": [
+        {
+          "type": "p",
+          "text": "A freezer inventory should answer the questions you actually ask at the door. What is here? Where is it? What could it help start?"
+        },
+        {
+          "type": "p",
+          "text": "Everything else has to earn its place on the note."
+        },
+        {
+          "type": "h2",
+          "text": "Record what changes a decision"
+        },
+        {
+          "type": "p",
+          "text": "Useful fields are usually plain: item, location, amount in ordinary words, and next use. These fields help when you are deciding whether dinner, lunch, or a grocery list can start from the freezer."
+        },
+        {
+          "type": "p",
+          "text": "If a field does not change a decision, it may not belong in the first version."
+        },
+        {
+          "type": "h2",
+          "text": "Use location as a field"
+        },
+        {
+          "type": "p",
+          "text": "Location matters because the freezer hides things. Write top shelf, door, front bin, back left, or small bag near the side. Use the words your household would understand."
+        },
+        {
+          "type": "p",
+          "text": "A vague item with a clear location is still easier to find than a perfect description with no place."
+        },
+        {
+          "type": "h2",
+          "text": "Leave out details nobody uses"
+        },
+        {
+          "type": "p",
+          "text": "Do not add columns because an inventory feels like it should have them. Extra identifiers, exact weight, long recipe plans, and future meal assignments often make the note heavier than the freezer needs."
+        },
+        {
+          "type": "p",
+          "text": "Leave those details alone unless someone truly uses them."
+        },
+        {
+          "type": "h2",
+          "text": "Review the inventory lightly"
+        },
+        {
+          "type": "p",
+          "text": "Before shopping or after a freezer-heavy meal, scan the note. Cross out one thing, move one location, or add one next use. Do not rebuild the whole list every time."
+        },
+        {
+          "type": "p",
+          "text": "A freezer inventory works when it stays small enough to survive an ordinary week."
+        },
+        {
+          "type": "p",
+          "text": "This article is general education only and is not medical advice."
+        }
+      ]
+    },
+    {
       "slug": "use-frozen-food-without-complicated-dinner",
       "date": "2026-12-15",
       "category": "Kitchen Systems",

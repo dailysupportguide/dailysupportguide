@@ -2639,7 +2639,7 @@
     "slug": "freezer-inventory-what-to-record",
     "title": "Freezer Inventory: What to Record and What to Leave Alone",
     "category": "Kitchen Systems",
-    "status": "approved",
+    "status": "published",
     "author": {
       "id": "theo-grant",
       "name": "Theo Grant"
@@ -2778,7 +2778,8 @@
       "grokRequired": false,
       "grok": "not_required_not_used"
     },
-    "originalPlannedDate": "2026-10-18"
+    "originalPlannedDate": "2026-10-18",
+    "publishedOn": "2026-12-16"
   },
   {
     "day": 20,
